@@ -18,6 +18,7 @@
 * user has_many servers, channels, direct_messages, friends through memberships
 * user has_many servers_owned through servers
 * user has_many messages
+* user has_many roles
 
 
 ## Servers
@@ -65,7 +66,7 @@
 * to make group DMs, users can only add friends
 
 
-## Messages (polymorphic association for channel/dm)
+## Messages (polymorphic association for channels/dms)
 |column_name     |data_type |details                      |
 |----------------|----------|-----------------------------|
 |id              |integer   |not null, primary key        |
@@ -82,7 +83,7 @@
 * message belongs_to author, channel || direct_message
 
 
-## Memberships (joins table, polymorphic association for server/channel/dm/friend)
+## Memberships (joins table, polymorphic association for servers/channels/dms/users)
 |column_name         |data_type |details                      |
 |--------------------|----------|-----------------------------|
 |id                  |integer   |not null, primary key        |
