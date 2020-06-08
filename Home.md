@@ -1,3 +1,3 @@
-Welcome to the Riscord wiki!
+Welcome to the null zone...
 
-Riscord is a Discord clone. 
+null is a Discord clone
